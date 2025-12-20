@@ -1,0 +1,17 @@
+# Ignore Mac system files
+.DS_Store
+
+# Ignore Environment Files (Security)
+.env
+.env.local
+.env.production
+
+# Ignore Dependencies (They are huge)
+node_modules/
+vendor/
+
+# Ignore Build Outputs
+.next/
+build/
+dist/
+storage/*.key
