@@ -1,47 +1,36 @@
-import type React from "react"
-import type { Metadata } from "next"
+import type { Metadata } from "next";
+import { Inter } from "next/font/google";
+import "@/styles/globals.css";
+import { Navbar } from "@/components/layout/Navbar";
+import { Footer } from "@/components/layout/Footer";
+import { Toaster } from "@/components/ui/toaster";
+import { SITE_CONFIG } from "@/constants";
 
-import { Analytics } from "@vercel/analytics/next"
-import "./globals.css"
-import { Lora, IBM_Plex_Mono } from 'next/font/google'
-import { Toaster } from "@/components/ui/toaster"; 
-
-
-const lora = Lora({
-  subsets: ["latin"],
-  variable: "--font-serif",
-  display: "swap",
-})
-
-const ibmPlexMono = IBM_Plex_Mono({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
-  variable: "--font-mono",
-  display: "swap",
-})
+const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Coming Soon - Stenar Trading",
-  description:
-    "Launching a modern international business solutions platform built for growth, reliability, and global impact.",
-  icons: {
-    icon: "/icon-dark-32x32.png", // <-- this will show on the browser tab
-    apple: "/icon-dark-32x32.png", // optional, also for Apple devices
+  title: {
+    default: SITE_CONFIG.name,
+    template: `%s | ${SITE_CONFIG.name}`,
   },
-}
+  description: SITE_CONFIG.description,
+};
 
 export default function RootLayout({
   children,
 }: Readonly<{
-  children: React.ReactNode
+  children: React.ReactNode;
 }>) {
   return (
     <html lang="en">
-      <body className={`${lora.variable} ${ibmPlexMono.variable} font-serif antialiased`}>
-        {children}
-        <Analytics />
-        <Toaster /> 
+      <body className={inter.className}>
+        <div className="flex min-h-screen flex-col">
+          <Navbar />
+          <main className="flex-1">{children}</main>
+          <Footer />
+        </div>
+        <Toaster />
       </body>
     </html>
-  )
+  );
 }

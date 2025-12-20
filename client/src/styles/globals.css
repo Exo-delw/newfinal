@@ -3,7 +3,6 @@
 
 @custom-variant dark (&:is(.dark *));
 
-/* --- Color Variables --- */
 :root {
   --background: linear-gradient(68.5deg, #214937 16.57%, #4A8152 100.9%);
   --foreground: #4a3f35;
@@ -87,7 +86,6 @@
   --shadow-color: #000000;
 }
 
-/* --- Theme Variables --- */
 @theme inline {
   --font-sans: "Libre Baskerville", "Libre Baskerville Fallback";
   --font-mono: "IBM Plex Mono", "IBM Plex Mono Fallback";
@@ -163,7 +161,7 @@
 
   body {
     position: relative;
-    isolation: isolate; /* 🔑 THIS FIXES IT */
+    isolation: isolate; 
     background: var(--background);
     color: var(--foreground);
   }
@@ -178,13 +176,12 @@
     background-size: cover;
     opacity: 0.15;
     pointer-events: none;
-    z-index: 0; /* 🔑 NOT -1 */
+    z-index: 0; 
   }
 }
 
 
 
-/* --- Custom Animations & Digital Font --- */
 @layer utilities {
   @keyframes fadeIn {
     from {
