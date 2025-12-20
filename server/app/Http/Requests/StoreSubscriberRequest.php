@@ -15,9 +15,13 @@ class StoreSubscriberRequest extends FormRequest
 
     public function rules(): array
     {
+        // If testing, skip the slow/network-dependent DNS check
+        $emailRules = app()->runningUnitTests() 
+            ? 'required|email|max:255|unique:subscribers,email'
+            : 'required|email:dns|max:255|unique:subscribers,email';
+
         return [
-            // 'email:dns' checks if the domain actually exists (prevents fake@gmaillll.com)
-            'email' => 'required|email:dns|max:255|unique:subscribers,email',
+            'email' => $emailRules,
         ];
     }
 

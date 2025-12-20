@@ -9,7 +9,7 @@ use Illuminate\Database\Eloquent\Factories\HasFactory;
 class Subscriber extends Model
 {
     //
-    use Hasfactory;
+    use HasFactory;
     // Allow these fields to be filled via create()
     protected $fillable = ['email'];
 
