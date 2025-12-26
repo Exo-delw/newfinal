@@ -14,11 +14,15 @@ class Service extends Model
         'slug', 
         'short_description', 
         'content', 
-        'icon' // Admin will paste a Lucide icon name (e.g., "Truck") or we handle URL later
+        'icon',
+        'gallery'
     ];
 
-    // This makes the route model binding use 'slug' instead of 'id'
-    // Example: /api/services/global-logistics instead of /api/services/5
+    protected $casts = [
+        'gallery' => 'array', // Auto-JSON conversion
+        'created_at' => 'datetime',
+    ];
+    
     public function getRouteKeyName()
     {
         return 'slug';

@@ -12,5 +12,14 @@ export const serviceService = {
   getBySlug: async (slug: string) => {
     const response = await apiClient.get<ApiResponse<ServiceItem>>(`/api/v1/services/${slug}`);
     return response.data;
+  },
+
+  // Admin: Create (Needs FormData)
+  create: async (formData: FormData) => {
+    const response = await apiClient.post('/api/v1/admin/services', formData, {
+      headers: { 'Content-Type': 'multipart/form-data' }, // Crucial for files
+    });
+    return response.data;
   }
+
 };

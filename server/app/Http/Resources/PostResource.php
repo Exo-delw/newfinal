@@ -13,13 +13,16 @@ class PostResource extends JsonResource
             'id' => $this->id,
             'title' => $this->title,
             'slug' => $this->slug,
-            'excerpt' => \Illuminate\Support\Str::limit(strip_tags($this->content), 150),
+            'category' => ucfirst($this->category), 
+            'short_description' => $this->excerpt,
             'content' => $this->content,
-            // Return full URL for image, or null
+            'author' => $this->author->name ?? 'Stenar Team',
             'thumbnail' => $this->thumbnail ? url($this->thumbnail) : null,
             'is_published' => $this->is_published,
             'created_at' => $this->created_at->format('M d, Y'),
             'human_date' => $this->created_at->diffForHumans(),
+            'gallery' => collect($this->gallery ?? [])->map(fn($path) => url($path)),
+            'is_featured' => $this->is_featured,
         ];
     }
 }

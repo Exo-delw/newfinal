@@ -13,15 +13,15 @@ return new class extends Migration
     {
         Schema::create('inquiries', function (Blueprint $table) {
             $table->id();
-            $table->string('name');
+            $table->string('full_name'); // Changed from 'name' to 'full_name'
             $table->string('email');
+            $table->string('phone_number')->nullable(); // [NEW] Add phone number
             $table->string('subject');
             $table->text('message');
-            $table->boolean('is_read')->default(false); // To track if admin read it
+            $table->boolean('is_read')->default(false);
             $table->timestamps();
         });
     }
-
     /**
      * Reverse the migrations.
      */

@@ -13,11 +13,22 @@ return new class extends Migration
 {
     Schema::create('posts', function (Blueprint $table) {
         $table->id();
+        
+        // Content
         $table->string('title');
         $table->string('slug')->unique();
-        $table->string('thumbnail')->nullable(); // Image path
+        $table->text('excerpt'); 
         $table->longText('content');
+        $table->string('thumbnail')->nullable(); 
+        $table->json('gallery')->nullable(); 
+        // Metadata
+        $table->string('category')->default('blog'); 
+        $table->boolean('is_featured')->default(false); 
         $table->boolean('is_published')->default(false);
+        
+        // Relationships
+        $table->foreignId('user_id')->constrained()->onDelete('cascade'); 
+        
         $table->timestamps();
     });
 }

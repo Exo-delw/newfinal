@@ -16,8 +16,9 @@ return new class extends Migration
             $table->string('title');
             $table->string('slug')->unique();
             $table->text('short_description');
-            $table->longText('content')->nullable(); // For detailed page
-            $table->string('icon')->nullable();      // URL to icon
+            $table->longText('content')->nullable(); 
+            $table->string('icon')->nullable();  
+            $table->json('gallery')->nullable();     
             $table->timestamps();
         });
     }

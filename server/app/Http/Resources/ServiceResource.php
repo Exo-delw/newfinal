@@ -16,6 +16,8 @@ class ServiceResource extends JsonResource
             'short_description' => $this->short_description,
             'content' => $this->content, // The full HTML details
             'icon' => $this->icon,
+            'icon' => $this->icon ? url($this->icon) : null,
+            'gallery' => collect($this->gallery ?? [])->map(fn($path) => url($path)),
             // 'link' => route('services.show', $this->slug), // Optional helper
             'updated_at' => $this->updated_at->toIso8601String(),
         ];

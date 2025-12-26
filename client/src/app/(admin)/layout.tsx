@@ -38,6 +38,10 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
             <Users size={20} /> Subscribers
           </Link>
 
+          <Link href="/admin/inquiries" className="flex items-center gap-3 px-4 py-3 text-slate-300 hover:bg-slate-800 rounded-lg transition">
+  <span className="text-xl">📩</span> Inquiries
+</Link>
+
           {/* Scalable: Add Blog later */}
           <div className="text-gray-500 text-xs uppercase mt-6 mb-2 px-4">Content</div>
           <Link href="#" className="flex items-center gap-3 px-4 py-3 text-slate-500 cursor-not-allowed">

@@ -9,7 +9,14 @@ class Inquiry extends Model
 {
     use HasFactory;
 
-    protected $fillable = ['name', 'email', 'subject', 'message', 'is_read'];
+    protected $fillable = [
+        'full_name',   
+        'email', 
+        'phone_number', 
+        'subject', 
+        'message', 
+        'is_read'
+    ];
     
     protected $casts = [
         'is_read' => 'boolean',

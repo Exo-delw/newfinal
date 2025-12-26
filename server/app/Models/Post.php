@@ -12,18 +12,30 @@ class Post extends Model
     protected $fillable = [
         'title', 
         'slug', 
-        'thumbnail', // Path to image
+        'excerpt',       
         'content', 
-        'is_published'
+        'thumbnail', 
+        'gallery',       
+        'category',      
+        'is_featured',   
+        'is_published',
+        'user_id'        
     ];
 
     protected $casts = [
         'is_published' => 'boolean',
+        'is_featured' => 'boolean',
+        'gallery' => 'array', 
         'created_at' => 'datetime',
     ];
 
     public function getRouteKeyName()
     {
         return 'slug';
+    }
+
+    public function author()
+    {
+        return $this->belongsTo(User::class, 'user_id');
     }
 }

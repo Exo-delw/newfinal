@@ -3,7 +3,7 @@ import { SITE_CONFIG, FOOTER_LINKS } from "@/constants";
 
 export function Footer() {
   return (
-    <footer className="border-t bg-slate-50">
+    <footer className="border-t bg-slate-50 border border-pink-600">
       <div className="container mx-auto px-4 py-12 md:py-16">
         <div className="grid grid-cols-1 gap-8 md:grid-cols-4">
           

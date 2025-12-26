@@ -20,6 +20,9 @@ class StoreServiceRequest extends FormRequest
             'short_description' => 'required|string|max:500',
             'content' => 'nullable|string', // Full HTML content
             'icon' => 'nullable|string|max:50', // e.g. "Truck"
+            // 'icon' => 'nullable|image|max:2048'
+            'gallery' => 'nullable|array',
+            'gallery.*' => 'image|max:2048',
         ];
 
         // Unique Slug Logic

@@ -41,6 +41,19 @@ class ServiceController extends Controller
         // Auto-generate slug if empty, or clean the provided one
         $data['slug'] = $this->generateSlug($data['title'], $request->slug ?? null);
 
+        // if ($request->hasFile('icon')) {
+        //     $data['icon'] = $this->uploadFile($request->file('icon'), 'services/icons');
+        // }
+
+        if ($request->hasFile('gallery')) {
+            $galleryPaths = [];
+            foreach ($request->file('gallery') as $file) {
+                $galleryPaths[] = $this->uploadFile($file, 'services/gallery');
+            }
+            $data['gallery'] = $galleryPaths;
+        }
+        
+
         $service = Service::create($data);
 
         return response()->json([

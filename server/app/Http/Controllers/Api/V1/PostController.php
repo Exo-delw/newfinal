@@ -22,8 +22,18 @@ class PostController extends Controller
     public function index(): AnonymousResourceCollection
     {
         // Only show published posts to public (unless admin param passed)
-        $query = Post::where('is_published', true)->latest();
-        
+        $query = Post::with('author') 
+                     ->where('is_published', true)
+                     ->latest();
+        if (request()->has('category')) {
+        $query->where('category', request('category'));
+        }
+
+        // Filter: Featured (Trending)
+        if (request()->has('featured')) {
+            $query->where('is_featured', true);
+        }
+
         // Allow limit for "Recent Posts" widget (e.g., ?limit=3)
         if (request()->has('limit')) {
             return PostResource::collection($query->take(request('limit'))->get());
@@ -55,17 +65,24 @@ class PostController extends Controller
     {
         $data = $request->validated();
 
-        // 1. Handle Slug
+        $data['user_id'] = $request->user()->id; // Assign current admin as author
+
         $data['slug'] = $this->generateSlug($data['title'], $request->slug ?? null);
 
-        // 2. Handle HTML Security
         $data['content'] = $this->sanitize($data['content']);
 
-        // 3. Handle Image Upload
         if ($request->hasFile('thumbnail')) {
-            $data['thumbnail'] = $this->uploadFile($request->file('thumbnail'), 'posts');
+            $data['thumbnail'] = $this->uploadFile($request->file('thumbnail'), 'posts/thumbnails');
         }
 
+        if ($request->hasFile('gallery')) {
+            $galleryPaths = [];
+            foreach ($request->file('gallery') as $file) {
+                $galleryPaths[] = $this->uploadFile($file, 'posts/gallery');
+            }
+            $data['gallery'] = $galleryPaths; // Eloquent casts this to JSON automatically
+        }
+        
         $post = Post::create($data);
 
         return response()->json([

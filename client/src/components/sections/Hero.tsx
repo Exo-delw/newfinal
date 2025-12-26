@@ -3,22 +3,31 @@ import { Button } from "@/components/ui/button";
 
 export function Hero() {
   return (
-    <section className="relative overflow-hidden bg-white py-20 md:py-32">
-      <div className="container mx-auto px-4 text-center">
-        <h1 className="text-4xl font-extrabold tracking-tight text-slate-900 sm:text-5xl md:text-6xl">
-          Global Trading <br className="hidden sm:inline" />
-          <span className="text-blue-600">Solutions for Tomorrow</span>
-        </h1>
-        <p className="mx-auto mt-6 max-w-2xl text-lg text-slate-600">
-          Stenar Trading PLC connects businesses with global markets. We provide 
-          reliable import/export services, logistics, and supply chain management.
-        </p>
-        <div className="mt-10 flex justify-center gap-4">
-          <Button size="lg" asChild>
-            <Link href="/contact">Partner With Us</Link>
+    <section className="relative w-full overflow-hidden bg-background py-6 md:py-18">
+      <div className="relative z-10 flex flex-col items-center gap-8 px-4 py-6">
+        <div className="flex flex-col w-full  items-center justify-center gap-4">
+          <h1 className="max-w-5xl font-semibold  text-6xl text-center  ">
+            Empowering Growth.
+          </h1>
+
+          <h2 className="max-w-5xl text-primary-light font-semibold text-6xl text-center  ">
+            Through Integrated Business Solutions
+          </h2>
+
+          <p className="w-full max-w-4xl mx-auto font-['Lora', Helvetica]  font-medium text-foreground/80 text-2xl text-center">
+            A business solution hub in Ethiopia delivering outsourcing,
+            technology, consulting, marketing, events, and incubation services
+            for organizations, investors, and international partners.
+          </p>
+        </div>
+
+        <div className="inline-flex items-center gap-5">
+          <Button variant="default" className=" gap-2.5 px-14 py-7 rounded-xl ">
+            <p className=" font-medium  text-lg ">Get in Touch</p>
           </Button>
-          <Button variant="outline" size="lg" asChild>
-            <Link href="/services">Our Services</Link>
+
+          <Button variant="outline" className=" gap-2.5 px-6 py-7 rounded-xl ">
+            <p className=" font-medium  text-lg ">Explore Our Services</p>
           </Button>
         </div>
       </div>
