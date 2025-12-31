@@ -26,6 +26,9 @@ class DatabaseSeeder extends Seeder
         Subscriber::factory(50)->create();
 
         //seeding using adminseeder
-        $this->call(AdminSeeder::class);
+        $this->call(
+            [AdminSeeder::class,
+             PostSeeder::class,
+            ]);
     }
 }

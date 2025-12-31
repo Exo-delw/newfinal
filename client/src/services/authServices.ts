@@ -21,5 +21,9 @@ export const authService = {
 
   isAuthenticated: () => {
     return typeof window !== 'undefined' && !!localStorage.getItem('token');
+  },
+  verifySession: async () => {
+    
+    return await apiClient.get('/api/user');
   }
 };

@@ -1,11 +1,13 @@
 import { Card } from "../layout/Card";
-import { Globe } from "lucide-react";
 import { Values } from "@/constants";
 
 export function OurValue(){
   return (
-    <section className=" flex flex-col items-center justify-center gap-12  bg-muted pt-30  pb-30 ">
-      <div className="text-7xl font-medium mb-10">
+    // Changed pt-30 pb-30 -> py-16 md:py-30
+    <section className="flex flex-col items-center justify-center gap-8 md:gap-12 bg-muted py-16 md:py-30 px-4">
+      
+      {/* Heading: text-7xl -> text-4xl md:text-7xl */}
+      <div className="text-4xl md:text-7xl font-bold mb-4 md:mb-10 text-center">
         <h1>
           {" "}
           What We{" "}
@@ -15,9 +17,11 @@ export function OurValue(){
         </h1>
       </div>
 
-      <div className="flex flex-wrap items-center mx-auto  gap-18 justify-between ">
+      {/* Cards Container */}
+      {/* Changed gap-18 -> gap-8 md:gap-18 */}
+      <div className="flex flex-wrap items-center justify-center mx-auto gap-8 md:gap-18 w-full">
         {
-          Values.map((value, index) => (
+          Values && Values.map((value, index) => (
             <Card
               key={index}
               variant="value"
@@ -27,7 +31,6 @@ export function OurValue(){
             />
           ))
         }
-        
       </div>
     </section>
   );

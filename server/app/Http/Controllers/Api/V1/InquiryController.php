@@ -52,8 +52,5 @@ class InquiryController extends Controller
         return InquiryResource::collection($messages);
     }
 
-    // public function index(): AnonymousResourceCollection
-    // {
-    //     return InquiryResource::collection(Inquiry::all());
-    // }
+   
 }

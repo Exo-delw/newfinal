@@ -1,21 +1,9 @@
-"use client";
-
-import { useEffect, useState } from "react";
 import Link from "next/link";
-import { serviceService } from "@/services/serviceService";
-import { ServiceItem } from "@/types";
+import { Services } from "@/constants";
+import Image from "next/image";
 
 export default function ServicesPage() {
-  const [services, setServices] = useState<ServiceItem[]>([]);
-  const [loading, setLoading] = useState(true);
-
-//   useEffect(() => {
-//     // Fetch data when page loads
-//     serviceService.getAll()
-//       .then((data) => setServices(data)) // Assumes data is ServiceItem[]
-//       .catch((err) => console.error(err))
-//       .finally(() => setLoading(false));
-//   }, []);
+ 
 
   return (
     <div className="container mx-auto px-4 py-16">
@@ -24,31 +12,35 @@ export default function ServicesPage() {
         <p className="mt-4 text-lg text-slate-600">Comprehensive solutions tailored to your business needs.</p>
       </div>
 
-      {loading ? (
-        <div className="text-center py-20 text-slate-500">Loading services...</div>
-      ) : services.length === 0 ? (
-        <div className="text-center py-20 bg-slate-50 rounded-lg">
-          <p className="text-slate-600">No services found at the moment.</p>
-        </div>
-      ) : (
+        
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-          {services.map((service) => (
-            <div key={service.id} className="group relative bg-white p-6 rounded-2xl shadow-sm border hover:shadow-md transition-shadow">
-              <div className="h-12 w-12 bg-blue-50 text-blue-600 rounded-lg flex items-center justify-center mb-4">
-                {/* Fallback Icon if none provided */}
-                <span className="font-bold text-xl">{service.title[0]}</span>
+          {Services.map((service) => (
+            <Link key={service.title} href={service.href} >
+            <div  className="group overflow-hidden relative bg-background rounded-2xl shadow-sm border hover:shadow-xl transition-shadow hover:ring-2 hover:ring-primary-light">
+              <div className=" absolute inset-0 w-full h-full overflow-hidden  group-hover:scale-120 transition-all duration-200 ease-in-out  z-0">
+                  <Image src={service.image} alt={service.title} fill />
               </div>
-              <h3 className="text-xl font-semibold text-slate-900 group-hover:text-blue-600 transition-colors">
-                <Link href={`/services/${service.slug}`}>
+
+              <div className="absolute inset-0 bg-primary opacity-30 blur-md hover:ring-2 hover:ring-primary-light" />
+
+              <div className="relative z-20 ">
+              <div className="h-12 w-12 bg-accent text-white rounded-lg flex group-hover:bg-primary items-center m-4  justify-center mb-4">
+                <span className="font-bold text-3xl">{service.title[0]}</span>
+              </div>
+              <h3 className="text-xl font-semibold text-background/90 p-2   group-hover:bg-primary transition-colors bg-accent-darker/80">
+                <Link href={service.href}>
                   <span className="absolute inset-0" />
                   {service.title}
                 </Link>
               </h3>
-              <p className="mt-2 text-slate-600 line-clamp-3">{service.short_description}</p>
+              <p className=" text-background/80 bg-foreground/40 p-3 text-md line-clamp-3">{service.description}</p>
+              </div>
+
             </div>
+            </Link>
           ))}
         </div>
-      )}
+      
     </div>
   );
 }

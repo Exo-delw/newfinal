@@ -94,8 +94,9 @@ class PostController extends Controller
     /**
      * Admin: Update Post
      */
-    public function update(StorePostRequest $request, Post $post): JsonResponse
+    public function update(StorePostRequest $request, $id): JsonResponse
     {
+        $post = Post::findOrFail($id);
         $data = $request->validated();
 
         // 1. Handle Slug
@@ -103,15 +104,29 @@ class PostController extends Controller
             $data['slug'] = $this->generateSlug($data['title'], $request->slug ?? null);
         }
 
-        // 2. Handle Content
+        // 2. Handle Content Sanitization
         if (isset($data['content'])) {
             $data['content'] = $this->sanitize($data['content']);
         }
 
-        // 3. Handle Image (Delete old one if new one uploaded)
+        // 3. Handle Thumbnail (Replace Logic)
         if ($request->hasFile('thumbnail')) {
-            $this->deleteFile($post->thumbnail); // Delete old
-            $data['thumbnail'] = $this->uploadFile($request->file('thumbnail'), 'posts');
+            $this->deleteFile($post->thumbnail); // Delete old file
+            $data['thumbnail'] = $this->uploadFile($request->file('thumbnail'), 'posts/thumbnails');
+        }
+
+        // 4. Handle Gallery (Merge Logic)
+        // If user uploads NEW photos, add them to the existing list
+        if ($request->hasFile('gallery')) {
+            $existingGallery = $post->gallery ?? []; // Get current array
+            $newGalleryPaths = [];
+
+            foreach ($request->file('gallery') as $file) {
+                $newGalleryPaths[] = $this->uploadFile($file, 'posts/gallery');
+            }
+
+            // Merge old + new
+            $data['gallery'] = array_merge($existingGallery, $newGalleryPaths);
         }
 
         $post->update($data);
@@ -125,8 +140,10 @@ class PostController extends Controller
     /**
      * Admin: Delete Post
      */
-    public function destroy(Post $post): JsonResponse
+    public function destroy($id): JsonResponse
     {
+        $post = Post::findOrFail($id);
+
         // Delete image file from storage
         $this->deleteFile($post->thumbnail);
         
@@ -135,3 +152,4 @@ class PostController extends Controller
         return response()->json(['message' => 'Post deleted successfully.']);
     }
 }
+

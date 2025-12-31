@@ -17,7 +17,9 @@ class PostResource extends JsonResource
             'short_description' => $this->excerpt,
             'content' => $this->content,
             'author' => $this->author->name ?? 'Stenar Team',
-            'thumbnail' => $this->thumbnail ? url($this->thumbnail) : null,
+            'thumbnail' => $this->thumbnail 
+            ? (str_starts_with($this->thumbnail, 'http') ? $this->thumbnail : url($this->thumbnail)) 
+            : null,
             'is_published' => $this->is_published,
             'created_at' => $this->created_at->format('M d, Y'),
             'human_date' => $this->created_at->diffForHumans(),

@@ -18,7 +18,7 @@ class StorePostRequest extends FormRequest
             'title' => 'required|string|max:200',
             'excerpt' => 'required|string|max:300',
             'content' => 'required|string',
-            'category' => 'required|string|in:news,blog,update',
+            'category' => 'required|string|in:news,blog,update,infrastructure,technology',
             'is_featured' => 'boolean',
             'is_published' => 'boolean',
             // Image validation: Optional on update, max 2MB

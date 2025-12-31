@@ -6,17 +6,24 @@ import { OurValue } from "@/components/sections/OurValue";
 import { OurServices } from "@/components/sections/OurServices";
 import { TrustedBy } from "@/components/sections/TrustedBy";
 import { OurDifference } from "@/components/sections/OurDifference";
+import { OurClients } from "@/components/sections/OurClients";
+import { Latest } from "@/components/sections/Latest";
+import { GetInTouch } from "@/components/sections/GetInTouch";
 export default function HomePage() {
   return (
-    <div>
+    <div className="flex relative flex-col gap-15 ">
       <Hero />
       <WhoWeAre />
-      <OurVission /> 
+      <OurVission />  
       <OurMission />
       <OurValue />
-      <OurServices />
+      <OurServices /> 
       <TrustedBy />
-      <OurDifference />
+      <OurDifference /> 
+      <OurClients />
+      <Latest /> 
+      <GetInTouch />
+      
     </div>
   );
 }
