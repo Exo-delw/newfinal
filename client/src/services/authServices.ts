@@ -24,6 +24,6 @@ export const authService = {
   },
   verifySession: async () => {
     
-    return await apiClient.get('/api/user');
+    return await apiClient.get('/api/v1/user');
   }
 };

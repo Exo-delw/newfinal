@@ -1,12 +1,10 @@
 "use client";
 import { useEffect, useState } from "react";
 import { Card } from "../layout/Card";
-import { Testimonials } from "@/constants";
 import { testimonialService } from "@/services/testimonialService";
 import { Testimonial } from "@/types";
 
 export function OurClients() {
-  const [featuredTestimonials, setFeaturedTestimonial] = useState(Testimonials[0]);
 
   const [list, setList] = useState<Testimonial[]>([]);
   const [featured, setFeatured] = useState<Testimonial | null>(null);

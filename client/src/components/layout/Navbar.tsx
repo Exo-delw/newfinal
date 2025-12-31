@@ -19,7 +19,7 @@ export function Navbar() {
           <img
             className="relative w-16 h-12 md:w-20 md:h-16 object-cover cursor-pointer"
             alt="Stenar Logo"
-            src="/whitelogo.png"
+            src="/logos/whitelogo.png"
           />
         </Link>
 

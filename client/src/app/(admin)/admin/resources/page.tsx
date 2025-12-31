@@ -7,6 +7,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { useToast } from "@/hooks/use-toast";
 import { Trash2, FileText, Link as LinkIcon, Upload } from "lucide-react";
+import { Label } from "@/components/ui/label";
 
 export default function AdminResourcesPage() {
   const { toast } = useToast();
@@ -87,9 +88,9 @@ export default function AdminResourcesPage() {
       <div className="bg-white p-6 rounded-xl border shadow-sm h-fit">
         <h3 className="text-xl font-bold mb-4">Add Resource</h3>
         <form onSubmit={handleSubmit} className="space-y-4">
-          
-          <Input placeholder="Title" value={title} onChange={e => setTitle(e.target.value)} required />
-          
+          <Label>Title </Label>
+          <Input placeholder="Title" value={title}  onChange={e => setTitle(e.target.value)} required />
+          <Label>Short Description... </Label>
           <textarea 
             placeholder="Short Description..." 
             className="w-full border rounded-md p-2 text-sm"

@@ -6,7 +6,6 @@ use App\Http\Controllers\Api\V1\SubscriberController;
 use App\Http\Controllers\Api\V1\AuthController;
 use App\Http\Controllers\Api\V1\TestimonialController;
 use App\Http\Controllers\Api\V1\InquiryController;
-use App\Http\Controllers\Api\V1\ServiceController;
 use App\Http\Controllers\Api\V1\PostController;
 use App\Http\Controllers\Api\V1\ResourceController;
 
@@ -23,8 +22,7 @@ Route::prefix('v1')->group(function () {
     Route::post('/login', [AuthController::class, 'login']);
     
     // Public Read-Only Content
-    Route::get('/services', [ServiceController::class, 'index']);
-    Route::get('/services/{service}', [ServiceController::class, 'show']);
+    
     
     Route::get('/posts', [PostController::class, 'index']);
     Route::get('/posts/{post}', [PostController::class, 'show']);
@@ -44,7 +42,6 @@ Route::prefix('v1')->group(function () {
         Route::get('/admin/posts', [PostController::class, 'adminIndex']); // View drafts too
         
         // CRUD Operations
-        Route::apiResource('admin/services', ServiceController::class)->except(['index', 'show']);
         Route::apiResource('admin/posts', PostController::class)->except(['index', 'show']);
         Route::apiResource('admin/testimonials', TestimonialController::class)->except(['index', 'show']);
 

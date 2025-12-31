@@ -140,7 +140,7 @@ export function Footer() {
           <div className={styles.logoBox}>
             <div className={styles.logo}>
               <Image
-                src="/whitelogo.png"
+                src="/logos/whitelogo.png"
                 alt="Stenar Trading Logo"
                 width={140}
                 height={140}

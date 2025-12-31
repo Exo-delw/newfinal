@@ -7,6 +7,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { useToast } from "@/hooks/use-toast";
 import { Trash2, Pencil, Star, Upload } from "lucide-react";
+import { Label } from "@/components/ui/label";
 
 export default function AdminTestimonialsPage() {
   const { toast } = useToast();
@@ -121,9 +122,11 @@ export default function AdminTestimonialsPage() {
         <h2 className="text-xl font-bold mb-4">{editingId ? "Edit Testimonial" : "Add New Client"}</h2>
         <form onSubmit={handleSubmit} className="space-y-4">
           
-          <Input placeholder="Client Name" value={title} onChange={e => setTitle(e.target.value)} required />
+          <Label> Title </Label>
+          <Input placeholder="Client Name"  value={title} onChange={e => setTitle(e.target.value)} required />
+          <Label> Role / Company </Label>
           <Input placeholder="Role / Company" value={subtitle} onChange={e => setSubtitle(e.target.value)} required />
-          
+          <Label> Quote...</Label>
           <textarea 
             className="w-full border rounded-md p-2 text-sm min-h-[100px]" 
             placeholder="Quote..." 
