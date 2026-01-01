@@ -16,12 +16,12 @@ export function OurMission() {
       </div>
 
       {/* Text Container */}
-      <div className="w-full md:w-3/4 flex flex-col items-center">
-          {/* text-4xl -> text-lg md:text-4xl */}
-          <p className="text-lg md:text-4xl font-poppins text-center leading-relaxed max-w-6xl px-4 text-foreground/60">
-            To deliver integrated, reliable, and   innovative business solutions that enable organizations, investors, and international partners to operate efficiently, sustainably, and confidently <span className=" flex h-1 " ></span> in Ethiopia and across Africa.
-          </p>
-      </div>
+<div className="w-full md:w-3/4 flex flex-col items-end">
+  <p className="text-lg md:text-4xl font-poppins text-right leading-relaxed max-w-6xl px-4 text-foreground/60">
+    To deliver integrated, reliable, and innovative business solutions that enable organizations, investors, and international partners to operate efficiently, sustainably, and confidently <span className="flex h-1"></span> in Ethiopia and across Africa.
+  </p>
+</div>
+
 
     </section>
   );

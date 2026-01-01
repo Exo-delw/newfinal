@@ -83,10 +83,9 @@ export const Services = [
 
 
 export const SOCIALS = [
-  { platform: "facebook", href: "https://facebook.com" },
-  { platform: "instagram", href: "https://instagram.com" },
-  { platform: "twitter", href: "https://twitter.com" },
-  { platform: "linkedin", href: "https://linkedin.com" },
-  { platform: "youtube", href: "https://youtube.com" },
-  { platform: "telegram", href: "https://t.me/stenar" },
+  { platform: "facebook", href: "https://www.facebook.com/profile.php?id=61558233645853 " },
+  { platform: "instagram", href: "https://www.instagram.com/stenartrading?igsh=NW11eGx6OHBvbWR4 " },
+  { platform: "twitter", href: "https://x.com/STENARTrading " },
+  { platform: "linkedin", href: "https://www.linkedin.com/company/stenartrading/ " }
+
 ];

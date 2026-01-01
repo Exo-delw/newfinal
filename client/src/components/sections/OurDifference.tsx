@@ -1,7 +1,7 @@
 const data =[
     "Integrated End-to-End Solutions",
     "International Standards, Local Expertise",
-    "Client-Focused Delivery Model",
+    "Client Focused Delivery Model",
     "Confidential & Accountable Operations",
     "Scalable & Sustainable Approach",
     "Partnership Driven Mindset"

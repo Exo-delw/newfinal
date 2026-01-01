@@ -64,8 +64,7 @@ export function Footer() {
         case "instagram": return <FaInstagram className="w-4 h-4" />;
         case "twitter": return <FaTwitter className="w-4 h-4" />;
         case "linkedin": return <FaLinkedin className="w-4 h-4" />;
-        case "youtube": return <FaYoutube className="w-4 h-4" />;
-        case "telegram": return <Send className="w-4 h-4" />;
+
         default: return <LinkIcon className="w-4 h-4" />;
     }
   }
@@ -152,7 +151,7 @@ export function Footer() {
       </div>
 
       <div className={styles.copyright}>
-        Copyright © 2025 Stenar Trading. All rights reserved.
+        Copyright © 2025 STENAR Trading. All rights reserved.
       </div>
     </footer>
   );

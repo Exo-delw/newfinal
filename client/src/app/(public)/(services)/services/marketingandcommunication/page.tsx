@@ -23,85 +23,75 @@ export default function MarketingCommunicationPage() {
     </h1>
 
     <p className="text-2xl md:text-3xl text-gray-700">
-      Strategic Marketing & Communication Solutions in Ethiopia & Africa
+      Strategic Marketing & Communication Solutions in Ethiopia And Africa
     </p>
 
-    <p className="mt-4 text-lg md:text-xl text-gray-600 max-w-3xl mx-auto mb-8">
-      Professional marketing, branding, digital campaigns, and stakeholder
-      engagement services for businesses, NGOs, and international partners.
-    </p>
+    
+    
 
-    <button className="bg-[#B8860B] text-white font-bold rounded-[12px] shadow-lg hover:bg-[#9d7000] transition-colors w-61 h-12">
-  Get in Touch
-</button>
   </div>
 </section>
 
 
    
-      <section className="max-w-5xl mx-auto px-4 py-14">
-        <SectionTitle title="" />
-        <p className="mb-4 leading-relaxed text-gray-700 text-lg md:text-xl">
-          We deliver professional marketing and communication services in
-          Ethiopia, supporting businesses, international organizations, NGOs,
-          and development partners to build strong brands, effective campaigns,
-          and meaningful stakeholder engagement.
-        </p>
-        <p className="leading-relaxed text-gray-700 text-lg md:text-xl">
-          Our strategic, data-driven, and creative marketing solutions help
-          organizations increase visibility, influence audiences, mobilize
-          resources, and achieve measurable growth — aligned with international
-          standards and local market insight.
-        </p>
-      </section>
+      <section className="max-w-6xl mx-auto px-4 py-14">
+  <SectionTitle title="" />
+  <p className="mb-4 leading-relaxed text-gray-700 text-lg md:text-xl">
+   We deliver professional marketing and communication services in Ethiopia, supporting businesses, international organizations, NGOs, and development partners to build strong brands, effective campaigns, and meaningful stakeholder engagement.
+  </p>
+  <p className="leading-relaxed text-gray-700 text-lg md:text-xl">
+    Our marketing and communication solutions help organizations increase visibility, influence audiences, mobilize resources, and achieve measurable growth through strategic, data driven, and creative approaches aligned with international standards. 
+  </p>
+</section>
 
  
-      <section className="max-w-6xl mx-auto px-4 py-14">
-        <SectionTitle title="WHAT WE OFFER" />
-        <div className="space-y-20">
-          {services.map((item, i) => (
-            <div
-              key={i}
-              className={`flex flex-col md:flex-row items-center ${
-                i % 2 === 0 ? "md:flex-row" : "md:flex-row-reverse"
-              }`}
-            >
-              <div
-                className={`md:w-1/3 flex items-center justify-center mb-4 md:mb-0 ${
-                  i % 2 === 0
-                    ? "md:justify-end md:pr-8"
-                    : "md:justify-start md:pl-8"
-                }`}
-              >
-                <div className="flex items-center space-x-4">
-                  {i % 2 === 0 && (
-                    <span className="font-bold text-2xl md:text-3xl text-[#B8860B]">
-                      {i + 1}
-                    </span>
-                  )}
-                  <h3 className="text-2xl md:text-3xl font-bold text-[#064028]">
-                    {item.title}
-                  </h3>
-                  {i % 2 !== 0 && (
-                    <span className="font-bold text-2xl md:text-3xl text-[#B8860B]">
-                      {i + 1}
-                    </span>
-                  )}
-                </div>
-              </div>
-
-              <div className="md:w-2/3 text-left md:pl-8">
-                <p className="text-gray-500 text-lg md:text-xl leading-relaxed">
-                  {item.desc}
-                </p>
-              </div>
-            </div>
-          ))}
+     <section className="max-w-6xl mx-auto px-4 py-8">
+  <SectionTitle title="WHAT WE OFFER" />
+  <div className="space-y-8">
+    {services.map((item, i) => (
+      <div
+        key={i}
+        className={`flex flex-col md:flex-row items-center ${
+          i % 2 === 0 ? "md:flex-row" : "md:flex-row-reverse"
+        }`}
+      >
+        <div
+          className={`md:w-1/3 flex items-center justify-center mb-4 md:mb-0 ${
+            i % 2 === 0
+              ? "md:justify-end md:pr-8"
+              : "md:justify-start md:pl-8"
+          }`}
+        >
+          <div className="flex items-center space-x-4">
+            {i % 2 === 0 && (
+              <span className="font-bold text-2xl md:text-3xl text-[#B8860B]">
+                {i + 1}
+              </span>
+            )}
+            <h3 className="text-2xl md:text-3xl font-bold text-[#064028]">
+              {item.title}
+            </h3>
+            {i % 2 !== 0 && (
+              <span className="font-bold text-2xl md:text-3xl text-[#B8860B]">
+                {i + 1}
+              </span>
+            )}
+          </div>
         </div>
-      </section>
+
+        <div className="md:w-2/3 text-left md:pl-8">
+          <p className="text-gray-500 text-lg md:text-xl leading-relaxed">
+            {item.desc}
+          </p>
+        </div>
+      </div>
+    ))}
+  </div>
+</section>
+
 
      
-      <section className="max-w-5xl mx-auto px-4 py-14">
+      <section className="max-w-6xl mx-auto px-4 py-14">
         <SectionTitle title="WHY WORK WITH US" />
         <ul className="list-inside space-y-4 text-lg md:text-xl">
           {reasons.map((item, i) => (
@@ -128,7 +118,7 @@ export default function MarketingCommunicationPage() {
       Let’s work together to build efficient operations, sustainable growth, and meaningful impact.
     </p>
     <button className="bg-[#064028] text-white font-bold rounded-xl shadow-lg hover:bg-[#9d7000] transition w-61 h-12">
-      Get in Touch
+      Contact Us Now
     </button>
   </div>
 </section>
@@ -150,34 +140,34 @@ function SectionTitle({ title }: { title: string }) {
 const services = [
   {
     title: "Branding & Corporate Communication",
-    desc: "Brand identity development, messaging frameworks, and corporate communication strategies that position organizations clearly and professionally across markets and stakeholders. (Branding services Ethiopia, corporate communication Ethiopia)",
+    desc: "Brand identity development, messaging frameworks, and corporate communication strategies that position organizations clearly and professionally across markets and stakeholders. ",
   },
   {
     title: "Digital Marketing & Advertisement",
-    desc: "SEO-optimized digital marketing, content creation, social media management, paid campaigns, website optimization, analytics, and high-quality targeted advertisement production for engagement and conversion. (Digital marketing Ethiopia, online marketing services Ethiopia)",
+    desc: "SEO-optimized digital marketing, content creation, social media management, paid campaigns, website optimization, analytics, and high quality targeted advertisement production for engagement and conversion. ",
   },
   {
     title: "Marketing & Sales Campaign Management",
-    desc: "Integrated outreach, product promotion, awareness, and sales activation campaigns designed to achieve business growth and project objectives. (Marketing campaign management Ethiopia, sales marketing services Ethiopia)",
+    desc: "Integrated outreach, product promotion, awareness, and sales activation campaigns designed to achieve business growth and project objectives. ",
   },
   {
     title: "Events Communication & Promotion",
-    desc: "Strategic communication, visibility, and promotional support for conferences, summits, exhibitions, launches, and public events — combining organic and paid engagement for maximum reach. (Event communication Ethiopia, event marketing services Ethiopia)",
+    desc: "Strategic communication, visibility, and promotional support for conferences, summits, exhibitions, launches, and public events combining organic and paid engagement for maximum reach. ",
   },
   {
     title: "Fundraising & Resource Mobilization Support",
-    desc: "Fundraising strategy development, donor communication materials, proposal visibility, and digital campaigns to strengthen NGO and institutional resource mobilization. (Fundraising support Ethiopia, NGO communication services)",
+    desc: "Fundraising strategy development, donor communication materials, proposal visibility, and digital campaigns to strengthen NGO and institutional resource mobilization. ",
   },
   {
     title: "Strategic Communication & Stakeholder Engagement",
-    desc: "Communication strategies that strengthen stakeholder relationships, public trust, advocacy efforts, and institutional reputation across Africa. (Strategic communication Ethiopia, stakeholder engagement services Africa)",
+    desc: "Communication strategies that strengthen stakeholder relationships, public trust, advocacy efforts, and institutional reputation across Africa. ",
   },
 ];
 
 const reasons = [
   "Integrated marketing and communication services under one coordinated strategy",
   "International standards combined with strong local market insight",
-  "Results-driven, data-informed execution with clear KPIs",
-  "Flexible and sector-responsive solutions for businesses, NGOs, and development partners",
+  "Results driven, data informed execution with clear KPIs",
+  "Flexible and sector responsive solutions for businesses, NGOs, and development partners",
   "Trusted communication partner in Ethiopia & across Africa",
 ];

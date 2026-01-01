@@ -24,86 +24,82 @@ from-transparent via-transparent to-white"></div>
     </h1>
 
     <p className="text-2xl md:text-3xl text-gray-700">
-      Practical Training & Capacity Building Solutions in Ethiopia & Africa
+      Practical Training & Capacity Building Solutions in Ethiopia And Africa
     </p>
 
-    <p className="mt-4 text-lg md:text-xl text-gray-600 max-w-3xl mx-auto mb-8">
-      Results-oriented training programs for individuals, organizations,
-      NGOs, and institutions aligned with real market and operational needs.
-    </p>
+    
 
-    <button className="bg-[#B8860B] text-white font-bold rounded-[12px] shadow-lg hover:bg-[#9d7000] transition-colors w-61 h-12">
-  Get in Touch
-</button>
+    
+
 
 
   </div>
 </section>
 
 
-      {/* INTRO SECTION */}
-      <section className="max-w-5xl mx-auto px-4 py-14">
-        <SectionTitle title="" />
-        <p className="mb-4 leading-relaxed text-gray-700 text-lg md:text-xl">
-          We deliver professional capacity building and training programs in
-          Ethiopia, supporting individuals, organizations, NGOs, and
-          institutions with practical, results-oriented learning solutions
-          aligned with market and operational needs.
-        </p>
-        <p className="leading-relaxed text-gray-700 text-lg md:text-xl">
-          Our Academy focuses on building real-world skills that improve
-          performance, productivity, and leadership through customized training
-          programs designed to international standards and local context.
-        </p>
-      </section>
-
-      {/* SERVICES SECTION */}
       <section className="max-w-6xl mx-auto px-4 py-14">
-        <SectionTitle title="WHAT WE OFFER" />
-        <div className="space-y-20">
-          {services.map((item, i) => (
-            <div
-              key={i}
-              className={`flex flex-col md:flex-row items-center ${
-                i % 2 === 0 ? "md:flex-row" : "md:flex-row-reverse"
-              }`}
-            >
-              <div
-                className={`md:w-1/3 flex items-center justify-center mb-4 md:mb-0 ${
-                  i % 2 === 0
-                    ? "md:justify-end md:pr-8"
-                    : "md:justify-start md:pl-8"
-                }`}
-              >
-                <div className="flex items-center space-x-4">
-                  {i % 2 === 0 && (
-                    <span className="font-bold text-2xl md:text-3xl text-[#B8860B]">
-                      {i + 1}
-                    </span>
-                  )}
-                  <h3 className="text-2xl md:text-3xl font-bold text-[#064028]">
-                    {item.title}
-                  </h3>
-                  {i % 2 !== 0 && (
-                    <span className="font-bold text-2xl md:text-3xl text-[#B8860B]">
-                      {i + 1}
-                    </span>
-                  )}
-                </div>
-              </div>
+  <SectionTitle title="" />
+  <p className="mb-4 leading-relaxed text-gray-700 text-lg md:text-xl">
+    We deliver professional capacity building and training programs in
+    Ethiopia, supporting individuals, organizations, NGOs, and
+    institutions with practical, results oriented learning solutions
+    aligned with market and operational needs.
+  </p>
+  <p className="leading-relaxed text-gray-700 text-lg md:text-xl">
+    Our Academy focuses on building real-world skills that improve
+    performance, productivity, and leadership through customized training
+    programs designed to international standards and local context.
+  </p>
+</section>
 
-              <div className="md:w-2/3 text-left md:pl-8">
-                <p className="text-gray-500 text-lg md:text-xl leading-relaxed">
-                  {item.desc}
-                </p>
-              </div>
-            </div>
-          ))}
+
+     <section className="max-w-6xl mx-auto px-4 py-8">
+  <SectionTitle title="WHAT WE OFFER" />
+  <div className="space-y-8">
+    {services.map((item, i) => (
+      <div
+        key={i}
+        className={`flex flex-col md:flex-row items-center ${
+          i % 2 === 0 ? "md:flex-row" : "md:flex-row-reverse"
+        }`}
+      >
+        <div
+          className={`md:w-1/3 flex items-center justify-center mb-4 md:mb-0 ${
+            i % 2 === 0 ? "md:justify-end md:pr-8" : "md:justify-start md:pl-8"
+          }`}
+        >
+          <div className="flex items-center space-x-4">
+            {i % 2 === 0 && (
+              <span className="font-bold text-2xl md:text-3xl text-[#B8860B]">
+                {i + 1}
+              </span>
+            )}
+            <h3 className="text-2xl md:text-3xl font-bold text-[#064028]">
+              {item.title}
+            </h3>
+            {i % 2 !== 0 && (
+              <span className="font-bold text-2xl md:text-3xl text-[#B8860B]">
+                {i + 1}
+              </span>
+            )}
+          </div>
         </div>
-      </section>
+
+        <div className="md:w-2/3 text-left md:pl-8">
+          <p className="text-gray-500 text-lg md:text-xl leading-relaxed">
+            {item.desc}
+          </p>
+        </div>
+      </div>
+    ))}
+  </div>
+</section>
+
+
 
       {/* WHY CHOOSE US */}
-      <section className="max-w-5xl mx-auto px-4 py-14">
+      <section className="max-w-6xl mx-auto px-4 py-14">
+
         <SectionTitle title="WHY WORK WITH US" />
         <ul className="list-inside space-y-4 text-lg md:text-xl">
           {reasons.map((item, i) => (
@@ -152,27 +148,27 @@ function SectionTitle({ title }: { title: string }) {
 const services = [
   {
     title: "Corporate & Institutional Training",
-    desc: "Customized training programs for organizations, NGOs, and institutions focused on workforce capability, operational efficiency, and leadership development. (Corporate training Ethiopia, professional skills training Ethiopia)",
+    desc: "Customized training programs for organizations, NGOs, and institutions focused on workforce capability, operational efficiency, and leadership development.",
   },
   {
     title: "Sales, Marketing & Digital Skills Training",
-    desc: "Practical training in sales, marketing, digital marketing, and customer engagement to improve outreach, conversion, and revenue performance. (Sales and marketing training Ethiopia, digital marketing training Ethiopia)",
+    desc: "Practical training in sales, marketing, digital marketing, and customer engagement to improve outreach, conversion, and revenue performance.",
   },
   {
     title: "Entrepreneurship & Business Development Training",
-    desc: "Entrepreneurship and business training programs equipping startups and entrepreneurs with financial, operational, and growth-focused skills. (Entrepreneurship training Ethiopia, business training programs Ethiopia)",
+    desc: "Entrepreneurship and business training programs equipping startups and entrepreneurs with financial, operational, and growth-focused skills.",
   },
   {
     title: "Project Management & Leadership Development",
-    desc: "Training in project management, leadership, and organizational effectiveness to support strong teams and successful project delivery. (Project management training Ethiopia, leadership training Africa)",
+    desc: "Training in project management, leadership, and organizational effectiveness to support strong teams and successful project delivery.",
   },
   {
     title: "Finance, Tax & Compliance Training",
-    desc: "Professional training in IFRS, Ethiopian tax regulations, E-Tax systems, Peachtree, and financial compliance for individuals and organizations. (IFRS training Ethiopia, Ethiopian tax regulations training, E-Tax training Ethiopia)",
+    desc: "Professional training in IFRS, Ethiopian tax regulations, E-Tax systems, Peachtree, and financial compliance for individuals and organizations.",
   },
   {
     title: "Capacity Building for Development & Social Projects",
-    desc: "Tailored capacity building programs for NGOs, donors, and development partners to strengthen institutional systems and community-level impact. (Capacity building for organizations Africa, NGO training services Ethiopia)",
+    desc: "Tailored capacity building programs for NGOs, donors, and development partners to strengthen institutional systems and community-level impact. ",
   },
 ];
 

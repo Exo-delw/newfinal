@@ -20,84 +20,82 @@ export default function OutsourcingPage() {
     </h1>
 
     <p className="text-2xl md:text-3xl text-gray-700">
-      Integrated Outsourcing Solutions in Ethiopia & Africa
+      Integrated Outsourcing Solutions in Ethiopia And Africa
     </p>
 
-    <p className="mt-4 text-lg md:text-xl text-gray-600 max-w-3xl mx-auto mb-8">
-      Outsourcing Services in Ethiopia for Organizations and International Partners
-    </p>
+   
+    
 
-    <button className="bg-[#B8860B] text-white font-bold rounded-[12px] shadow-lg hover:bg-[#9d7000] transition-colors w-61 h-12">
-  Get in Touch
-</button>
   </div>
 </section>
 
 
-      <section className="max-w-5xl mx-auto px-4 py-14">
-        <SectionTitle title="" />
-        <p className="mb-4 leading-relaxed text-gray-700 text-lg md:text-xl">
-          We provide professional outsourcing services in Ethiopia, supporting
-          organizations, international institutions, NGOs, and private sector
-          companies with reliable, compliant, and performance-driven business
-          process outsourcing solutions.
-        </p>
-        <p className="leading-relaxed text-gray-700 text-lg md:text-xl">
-          Our outsourcing services enable clients to focus on their core mission
-          while we manage essential operational functions with confidentiality,
-          accountability, and international standards. We deliver tailored
-          outsourcing solutions across human resources, payroll, sales and
-          marketing workforce, IT support, and project-based outsourcing in
-          Ethiopia and across Africa.
-        </p>
-      </section>
+      <section className="max-w-6xl mx-auto px-4 py-14">
+  <SectionTitle title="" />
+  <p className="mb-4 leading-relaxed text-gray-700 text-lg md:text-xl">
+    We provide professional outsourcing services in Ethiopia, supporting
+    organizations, international institutions, NGOs, and private sector
+    companies with reliable, compliant, and performance driven business
+    process outsourcing solutions.
+  </p>
+  <p className="leading-relaxed text-gray-700 text-lg md:text-xl">
+    Our outsourcing services enable clients to focus on their core mission
+    while we manage essential operational functions with confidentiality,
+    accountability, and international standards. 
+  </p>
+</section>
+
+
+
+     <section className="max-w-6xl mx-auto px-4 py-8">
+  <SectionTitle title="WHAT WE OFFER" />
+  <div className="space-y-8">
+    {services.map((item, i) => (
+      <div
+        key={i}
+        className={`flex flex-col md:flex-row items-center ${
+          i % 2 === 0 ? "md:flex-row" : "md:flex-row-reverse"
+        }`}
+      >
+        <div
+          className={`md:w-1/3 flex items-center justify-center mb-4 md:mb-0 ${
+            i % 2 === 0
+              ? "md:justify-end md:pr-8 md:pl-0"
+              : "md:justify-start md:pl-8 md:pr-0"
+          }`}
+        >
+          {i % 2 === 0 ? (
+            <div className="flex items-center space-x-4">
+              <span className="font-bold text-2xl md:text-3xl text-[#B8860B]">
+                {i + 1}
+              </span>
+              <h3 className="text-2xl md:text-3xl font-bold text-[#064028]">
+                {item.title}
+              </h3>
+            </div>
+          ) : (
+            <div className="flex items-center space-x-4">
+              <h3 className="text-2xl md:text-3xl font-bold text-[#064028]">
+                {item.title}
+              </h3>
+              <span className="font-bold text-2xl md:text-3xl text-[#B8860B]">
+                {i + 1}
+              </span>
+            </div>
+          )}
+        </div>
+        <div className="md:w-2/3 text-left md:pl-8 md:pr-0">
+          <p className="text-gray-500 text-lg md:text-xl leading-relaxed">
+            {item.desc}
+          </p>
+        </div>
+      </div>
+    ))}
+  </div>
+</section>
+
 
       <section className="max-w-6xl mx-auto px-4 py-14">
-        <SectionTitle title="WHAT WE OFFER" />
-        <div className="space-y-20">
-          {services.map((item, i) => (
-            <div
-              key={i}
-              className={`flex flex-col md:flex-row items-center ${
-                i % 2 === 0 ? "md:flex-row" : "md:flex-row-reverse"
-              }`}
-            >
-              <div
-                className={`md:w-1/3 flex items-center justify-center mb-4 md:mb-0 ${
-                  i % 2 === 0 ? "md:justify-end md:pr-8 md:pl-0" : "md:justify-start md:pl-8 md:pr-0"
-                }`}
-              >
-                {i % 2 === 0 ? (
-                  <div className="flex items-center space-x-4">
-                    <span className="font-bold text-2xl md:text-3xl text-[#B8860B]">
-                      {i + 1}
-                    </span>
-                    <h3 className="text-2xl md:text-3xl font-bold text-[#064028]">
-                      {item.title}
-                    </h3>
-                  </div>
-                ) : (
-                  <div className="flex items-center space-x-4">
-                    <h3 className="text-2xl md:text-3xl font-bold text-[#064028]">
-                      {item.title}
-                    </h3>
-                    <span className="font-bold text-2xl md:text-3xl text-[#B8860B]">
-                      {i + 1}
-                    </span>
-                  </div>
-                )}
-              </div>
-              <div className="md:w-2/3 text-left md:pl-8 md:pr-0">
-                <p className="text-gray-500 text-lg md:text-xl leading-relaxed">
-                  {item.desc}
-                </p>
-              </div>
-            </div>
-          ))}
-        </div>
-      </section>
-
-      <section className="max-w-5xl mx-auto px-4 py-14">
         <SectionTitle title="WHY WORK WITH US" />
         <ul className="list-inside space-y-4 text-lg md:text-xl">
           {reasons.map((item, i) => (
@@ -121,7 +119,7 @@ export default function OutsourcingPage() {
       Let’s work together to build efficient operations, sustainable growth, and meaningful impact.
     </p>
     <button className="bg-[#064028] text-white font-bold rounded-xl shadow-lg hover:bg-[#9d7000] transition w-61 h-12">
-      Get in Touch
+      Contact Us Now
     </button>
   </div>
 </section>
@@ -159,7 +157,7 @@ const services = [
   },
   {
     title: "Project & Community Based Outsourcing",
-    desc: "Staffing, coordination, reporting, and implementation support for development and donor-funded projects.",
+    desc: "Staffing, coordination, reporting, and implementation support for development and donor funded projects.",
   },
 ];
 

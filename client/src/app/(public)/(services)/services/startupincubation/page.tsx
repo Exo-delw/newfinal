@@ -26,76 +26,75 @@ export default function IncubationPage() {
       End-to-End Startup & Project Incubation Services in Ethiopia
     </p>
 
-    <p className="mt-4 text-lg md:text-xl text-gray-600 max-w-3xl mx-auto mb-8">
-      Structured support for entrepreneurs, organizations, development
-      partners, and investors from idea stage to fully operational entities.
-    </p>
+    
 
-    <button className="bg-[#B8860B] text-white font-bold rounded-[12px] shadow-lg hover:bg-[#9d7000] transition-colors w-61 h-12">
-  Get in Touch
-</button>
+
   </div>
 </section>
 
 
-      <section className="max-w-5xl mx-auto px-4 py-14">
-        <SectionTitle title="" />
-        <p className="mb-4 leading-relaxed text-gray-700 text-lg md:text-xl">
-          Our incubation services transform concepts into functioning businesses
-          and projects by managing legal setup, systems, operations, staffing,
-          and compliance—delivered with professionalism, confidentiality, and
-          international standards.
-        </p>
-      </section>
+      <section className="max-w-6xl mx-auto px-4 py-14">
+
+
+  <SectionTitle title="" />
+  <p className="mb-4 leading-relaxed text-gray-700 text-lg md:text-xl">
+    We provide structured startup and project incubation services in Ethiopia, supporting entrepreneurs, organizations, development partners, and investors from idea stage to fully operational entities
+  </p>
+  <p className="leading-relaxed text-gray-700 text-lg md:text-xl">
+    Our incubation services transform concepts into functioning businesses and projects by managing legal setup, systems, operations, staffing, and compliance delivered with professionalism, confidentiality, and international standards.
+  </p>
+</section>
+
 
     
-      <section className="max-w-6xl mx-auto px-4 py-14">
-        <SectionTitle title="WHAT WE OFFER" />
-        <div className="space-y-20">
-          {services.map((item, i) => (
-            <div
-              key={i}
-              className={`flex flex-col md:flex-row items-center ${
-                i % 2 === 0 ? "md:flex-row" : "md:flex-row-reverse"
-              }`}
-            >
-              <div
-                className={`md:w-1/3 flex items-center justify-center mb-4 md:mb-0 ${
-                  i % 2 === 0
-                    ? "md:justify-end md:pr-8"
-                    : "md:justify-start md:pl-8"
-                }`}
-              >
-                <div className="flex items-center space-x-4">
-                  {i % 2 === 0 && (
-                    <span className="font-bold text-2xl md:text-3xl text-[#B8860B]">
-                      {i + 1}
-                    </span>
-                  )}
-                  <h3 className="text-2xl md:text-3xl font-bold text-[#064028]">
-                    {item.title}
-                  </h3>
-                  {i % 2 !== 0 && (
-                    <span className="font-bold text-2xl md:text-3xl text-[#B8860B]">
-                      {i + 1}
-                    </span>
-                  )}
-                </div>
-              </div>
-
-              <div className="md:w-2/3 text-left md:pl-8">
-                <p className="text-gray-500 text-lg md:text-xl leading-relaxed">
-                  {item.desc}
-                </p>
-              </div>
-            </div>
-          ))}
+      <section className="max-w-6xl mx-auto px-4 py-8">
+  <SectionTitle title="WHAT WE OFFER" />
+  <div className="space-y-8">
+    {services.map((item, i) => (
+      <div
+        key={i}
+        className={`flex flex-col md:flex-row items-center ${
+          i % 2 === 0 ? "md:flex-row" : "md:flex-row-reverse"
+        }`}
+      >
+        <div
+          className={`md:w-1/3 flex items-center justify-center mb-4 md:mb-0 ${
+            i % 2 === 0
+              ? "md:justify-end md:pr-8"
+              : "md:justify-start md:pl-8"
+          }`}
+        >
+          <div className="flex items-center space-x-4">
+            {i % 2 === 0 && (
+              <span className="font-bold text-2xl md:text-3xl text-[#B8860B]">
+                {i + 1}
+              </span>
+            )}
+            <h3 className="text-2xl md:text-3xl font-bold text-[#064028]">
+              {item.title}
+            </h3>
+            {i % 2 !== 0 && (
+              <span className="font-bold text-2xl md:text-3xl text-[#B8860B]">
+                {i + 1}
+              </span>
+            )}
+          </div>
         </div>
-      </section>
+
+        <div className="md:w-2/3 text-left md:pl-8">
+          <p className="text-gray-500 text-lg md:text-xl leading-relaxed">
+            {item.desc}
+          </p>
+        </div>
+      </div>
+    ))}
+  </div>
+</section>
+
 
       
-      <section className="max-w-5xl mx-auto px-4 py-14">
-        <SectionTitle title="THIS IS WHY YOU SHOULD CHOOSE US" />
+      <section className="max-w-6xl mx-auto px-4 py-14">
+        <SectionTitle title="WHY WORK WITH US" />
         <ul className="list-inside space-y-4 text-lg md:text-xl">
           {reasons.map((item, i) => (
             <li
@@ -122,7 +121,7 @@ export default function IncubationPage() {
       Let’s work together to build efficient operations, sustainable growth, and meaningful impact.
     </p>
     <button className="bg-[#064028] text-white font-bold rounded-xl shadow-lg hover:bg-[#9d7000] transition w-61 h-12">
-      Get in Touch
+      Contact Us Now
     </button>
   </div>
 </section>
@@ -144,27 +143,27 @@ function SectionTitle({ title }: { title: string }) {
 const services = [
   {
     title: "Startup Incubation & Venture Development",
-    desc: "Support for entrepreneurs from idea validation to business launch, including business modeling, registration, and operational setup. (startup incubation Ethiopia, entrepreneurship support Ethiopia)",
+    desc: "Support for entrepreneurs from idea validation to business launch, including business modeling, registration, and operational setup.",
   },
   {
     title: "End-to-End Company Setup & Launch",
-    desc: "Full company setup including legal registration, office setup, staffing, systems, and documentation. (company setup services Ethiopia, business registration Ethiopia)",
+    desc: "Full company setup including legal registration, office setup, staffing, systems, and documentation. ",
   },
   {
     title: "Systems, Technology & Digital Enablement",
-    desc: "Development of websites, business systems, and digital tools for operational readiness and scalability. (business system development Ethiopia, startup technology solutions Africa)",
+    desc: "Development of websites, business systems, and digital tools for operational readiness and scalability.",
   },
   {
     title: "Project Incubation for NGOs & Development Partners",
-    desc: "Incubation of donor-funded and development projects including staffing, coordination, reporting, and operational systems. (project incubation Ethiopia, development project support Africa)",
+    desc: "Incubation of donor funded and development projects including staffing, coordination, reporting, and operational systems. ",
   },
   {
     title: "Business Scaling & Growth Readiness",
-    desc: "Support for scaling through process optimization, team structuring, compliance, and investor readiness. (startup scaling Ethiopia, business growth advisory Africa)",
+    desc: "Support for scaling through process optimization, team structuring, compliance, and investor readiness.",
   },
   {
     title: "Investment Readiness & Partnership Support",
-    desc: "Preparation for funding, partnerships, and long-term sustainability. (startup investment Ethiopia, investor readiness support)",
+    desc: "Preparation for funding, partnerships, and long term sustainability. ",
   },
 ];
 
@@ -173,5 +172,5 @@ const reasons = [
   "Integrated business, technology, and operational setup under one roof",
   "Designed for entrepreneurs, NGOs, and institutions",
   "Local execution with international standards",
-  "Fair, transparent, and potential-based engagement",
+  "Fair, transparent, and potential based engagement",
 ];

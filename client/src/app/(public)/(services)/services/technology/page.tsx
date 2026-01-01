@@ -24,82 +24,76 @@ export default function TechnologySolutionsPage() {
     </h1>
 
     <p className="text-2xl md:text-3xl text-gray-700">
-      Custom Technology & Digital Solutions in Ethiopia & Africa
+      Custom Technology & Digital Solutions in Ethiopia And Africa
     </p>
 
-    <p className="mt-4 text-lg md:text-xl text-gray-600 max-w-3xl mx-auto mb-8">
-      Secure, scalable, and custom-built digital solutions for businesses,
-      NGOs, institutions, and international organizations.
-    </p>
+    
 
-    <button className="bg-[#B8860B] text-white font-bold rounded-[12px] shadow-lg hover:bg-[#9d7000] transition-colors w-61 h-12">
-  Get in Touch
-</button>
+    
+
   </div>
 </section>
 
 
-      <section className="max-w-5xl mx-auto px-4 py-14">
-        <SectionTitle title="" />
-        <p className="mb-4 leading-relaxed text-gray-700 text-lg md:text-xl">
-          We deliver professional technology solutions in Ethiopia, supporting
-          businesses, international organizations, NGOs, and institutions with
-          reliable, secure, and scalable digital products tailored to operational
-          and growth needs.
-        </p>
-        <p className="leading-relaxed text-gray-700 text-lg md:text-xl">
-          Our technology solutions help organizations automate processes,
-          improve efficiency, enhance user experience, and scale sustainably
-          through custom-built systems developed to international standards.
-        </p>
-      </section>
+   <section className="max-w-6xl mx-auto px-4 py-14">
+  <SectionTitle title="" />
+  <p className="mb-4 leading-relaxed text-gray-700 text-lg md:text-xl">
+   We deliver professional marketing and communication services in Ethiopia, supporting businesses, international organizations, NGOs, and development partners to build strong brands, effective campaigns, and meaningful stakeholder engagement.
+  </p>
+  <p className="leading-relaxed text-gray-700 text-lg md:text-xl">
+    Our marketing and communication solutions help organizations increase visibility, influence audiences, mobilize resources, and achieve measurable growth through strategic, data driven, and creative approaches aligned with international standards. 
+  </p>
+</section>
 
-      <section className="max-w-6xl mx-auto px-4 py-14">
-        <SectionTitle title="WHAT WE OFFER" />
-        <div className="space-y-20">
-          {services.map((item, i) => (
-            <div
-              key={i}
-              className={`flex flex-col md:flex-row items-center ${
-                i % 2 === 0 ? "md:flex-row" : "md:flex-row-reverse"
-              }`}
-            >
-              <div
-                className={`md:w-1/3 flex items-center justify-center mb-4 md:mb-0 ${
-                  i % 2 === 0
-                    ? "md:justify-end md:pr-8"
-                    : "md:justify-start md:pl-8"
-                }`}
-              >
-                <div className="flex items-center space-x-4">
-                  {i % 2 === 0 && (
-                    <span className="font-bold text-2xl md:text-3xl text-[#B8860B]">
-                      {i + 1}
-                    </span>
-                  )}
-                  <h3 className="text-2xl md:text-3xl font-bold text-[#064028]">
-                    {item.title}
-                  </h3>
-                  {i % 2 !== 0 && (
-                    <span className="font-bold text-2xl md:text-3xl text-[#B8860B]">
-                      {i + 1}
-                    </span>
-                  )}
-                </div>
-              </div>
 
-              <div className="md:w-2/3 text-left md:pl-8">
-                <p className="text-gray-500 text-lg md:text-xl leading-relaxed">
-                  {item.desc}
-                </p>
-              </div>
-            </div>
-          ))}
+
+      <section className="max-w-6xl mx-auto px-4 py-8">
+  <SectionTitle title="WHAT WE OFFER" />
+  <div className="space-y-8">
+    {services.map((item, i) => (
+      <div
+        key={i}
+        className={`flex flex-col md:flex-row items-center ${
+          i % 2 === 0 ? "md:flex-row" : "md:flex-row-reverse"
+        }`}
+      >
+        <div
+          className={`md:w-1/3 flex items-center justify-center mb-4 md:mb-0 ${
+            i % 2 === 0
+              ? "md:justify-end md:pr-8"
+              : "md:justify-start md:pl-8"
+          }`}
+        >
+          <div className="flex items-center space-x-4">
+            {i % 2 === 0 && (
+              <span className="font-bold text-2xl md:text-3xl text-[#B8860B]">
+                {i + 1}
+              </span>
+            )}
+            <h3 className="text-2xl md:text-3xl font-bold text-[#064028]">
+              {item.title}
+            </h3>
+            {i % 2 !== 0 && (
+              <span className="font-bold text-2xl md:text-3xl text-[#B8860B]">
+                {i + 1}
+              </span>
+            )}
+          </div>
         </div>
-      </section>
+
+        <div className="md:w-2/3 text-left md:pl-8">
+          <p className="text-gray-500 text-lg md:text-xl leading-relaxed">
+            {item.desc}
+          </p>
+        </div>
+      </div>
+    ))}
+  </div>
+</section>
+
 
     
-      <section className="max-w-5xl mx-auto px-4 py-14">
+      <section className="max-w-6xl mx-auto px-4 py-14">
         <SectionTitle title="WHY WORK WITH US" />
         <ul className="list-inside space-y-4 text-lg md:text-xl">
           {reasons.map((item, i) => (
@@ -126,7 +120,7 @@ export default function TechnologySolutionsPage() {
       Let’s work together to build efficient operations, sustainable growth, and meaningful impact.
     </p>
     <button className="bg-[#064028] text-white font-bold rounded-xl shadow-lg hover:bg-[#9d7000] transition w-61 h-12">
-      Get in Touch
+      Contact Us Now
     </button>
   </div>
 </section>
@@ -148,27 +142,27 @@ function SectionTitle({ title }: { title: string }) {
 const services = [
   {
     title: "Website Design & Development",
-    desc: "Design and development of modern, fully functional, SEO-optimized, and user-friendly websites that strengthen digital presence, credibility, and conversion. (Website development company Ethiopia, custom website development Ethiopia)",
+    desc: "Design and development of modern, fully functional, SEO-optimized, and user friendly websites that strengthen digital presence, credibility, and conversion.",
   },
   {
     title: "Custom Software & System Development",
-    desc: "Tailored software solutions aligned with organizational workflows, including ERP, CRM, inventory management, and internal operation platforms. (Software development company Ethiopia, ERP system development Ethiopia)",
+    desc: "Tailored software solutions aligned with organizational workflows, including ERP, CRM, inventory management, and internal operation platforms. ",
   },
   {
     title: "Learning Management Systems (LMS)",
-    desc: "Secure and scalable LMS platforms for training institutions, NGOs, corporates, and projects to deliver, manage, and track learning programs. (Learning management system development Ethiopia, LMS solutions Africa)",
+    desc: "Secure and scalable LMS platforms for training institutions, NGOs, corporates, and projects to deliver, manage, and track learning programs. ",
   },
   {
     title: "E-Commerce & Digital Platforms",
-    desc: "Development of e-commerce platforms and digital marketplaces with secure payment integration, inventory control, and customer management features. (E-commerce website development Ethiopia, digital platform development Africa)",
+    desc: "Development of e-commerce platforms and digital marketplaces with secure payment integration, inventory control, and customer management features.",
   },
   {
     title: "System Integration & Business Automation",
-    desc: "System integration and automation solutions that improve data flow, operational efficiency, and decision-making across departments. (System integration services Africa, business automation solutions)",
+    desc: "System integration and automation solutions that improve data flow, operational efficiency, and decision making across departments. ",
   },
   {
     title: "Technology Consulting & Digital Transformation",
-    desc: "Technology advisory, system assessments, and digital transformation planning to help organizations adopt the right digital solutions efficiently. (Technology consulting Ethiopia, digital transformation services Africa)",
+    desc: "Technology advisory, system assessments, and digital transformation planning to help organizations adopt the right digital solutions efficiently. ",
   },
 ];
 

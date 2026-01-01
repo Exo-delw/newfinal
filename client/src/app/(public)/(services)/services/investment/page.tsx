@@ -4,44 +4,37 @@ export default function ConsultingPage() {
   return (
     <main className="bg-white text-gray-800 min-h-screen font-sans">
       {/* HERO SECTION */}
-      <section className="relative py-24 px-4 md:px-20 text-center overflow-hidden">
-        <div className="absolute inset-0">
-          <img
-            src="/images/invest.jpeg"
-            
-            className="w-full h-full object-cover blur-[1px] scale-100"
-          />
-          <div className="absolute inset-0 bg-white/60"></div>
-          <div className="absolute inset-0 bg-linear-to-b from-transparent via-transparent to-white/80"></div>
-        </div>
+     <section className="relative py-24 px-4 md:px-20 text-center overflow-hidden">
+  <div className="absolute inset-0">
+    <img
+  src="/images/investment.png"
+  className="w-full h-full object-cover"
+  style={{ objectPosition: "center 30%" }}
+/>
 
-        <div className="relative z-10">
-          <h1 className="text-5xl md:text-6xl font-bold mb-4 tracking-wide text-[#064028]">
-            CONSULTING SERVICES
-          </h1>
 
-          <p className="text-2xl md:text-3xl text-gray-700">
-            Investment, Business & Social Affairs Consulting in Ethiopia
-          </p>
+    {/* soft fade to white at the bottom */}
+    <div className="absolute inset-0 bg-gradient-to-b from-transparent via-white/30 to-white" />
+  </div>
 
-          <p className="mt-4 text-lg md:text-xl text-gray-600 max-w-3xl mx-auto mb-8">
-            Professional advisory services for businesses, investors, NGOs, and
-            development partners to ensure strategic, compliant, and impact-driven solutions.
-          </p>
+  <div className="relative z-10">
+    <h1 className="text-5xl md:text-6xl font-bold mb-4 tracking-wide text-[#064028]">
+      CONSULTING SERVICES
+    </h1>
 
-          <button className="bg-[#B8860B] text-white font-bold rounded-[12px] shadow-lg hover:bg-[#9d7000] transition-colors w-61 h-12">
-  Get in Touch
-</button>
-        </div>
-      </section>
+    <p className="text-2xl md:text-3xl text-gray-700">
+      Investment, Business & Social Affairs Consulting in Ethiopia 
+    </p>
+  </div>
+</section>
+
+
 
    
-      <section className="max-w-5xl mx-auto px-4 py-14">
+    <section className="max-w-6xl mx-auto px-4 py-14">
         <SectionTitle title="" />
         <p className="mb-4 leading-relaxed text-gray-700 text-lg md:text-xl">
-          We provide professional consulting services in Ethiopia, supporting
-          businesses, investors, international organizations, NGOs, and
-          development partners with strategic, compliant, and impact-driven advisory solutions.
+          We provide professional consulting services in Ethiopia, supporting businesses, investors, international organizations, NGOs, and development partners with strategic, compliant, and impact-driven advisory solutions.
         </p>
         <p className="leading-relaxed text-gray-700 text-lg md:text-xl">
           Our consulting services help clients navigate investment, market
@@ -51,7 +44,7 @@ export default function ConsultingPage() {
       </section>
 
 
-      <section className="max-w-6xl mx-auto px-4 py-14">
+      <section className="max-w-6xl mx-auto px-4 py-8">
         <SectionTitle title="WHAT WE OFFER" />
         <div className="space-y-20">
           {services.map((item, i) => (
@@ -96,7 +89,7 @@ export default function ConsultingPage() {
       </section>
 
    
-      <section className="max-w-5xl mx-auto px-4 py-14">
+      <section className="max-w-6xl mx-auto px-4 py-14">
         <SectionTitle title="WHY WORK WITH US" />
         <ul className="list-inside space-y-4 text-lg md:text-xl">
           {reasons.map((item, i) => (
@@ -124,7 +117,7 @@ export default function ConsultingPage() {
       Let’s work together to build efficient operations, sustainable growth, and meaningful impact.
     </p>
     <button className="bg-[#064028] text-white font-bold rounded-xl shadow-lg hover:bg-[#9d7000] transition w-61 h-12">
-      Get in Touch
+      Contact Us Now
     </button>
   </div>
 </section>
